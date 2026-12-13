@@ -39,17 +39,6 @@ export const products = [
     isPlaceholder: false,
   },
   {
-    id: 'ironman-comic-classic',
-    name: 'Camiseta Ironman comics',
-    category: 'marvel',
-    description: 'Corte clásico unisex en color negro. Portada de comic de Ironman en el pecho con sello de Marvel en la espalda.',
-    price: '$14 USD',
-    featured: true,
-    tags: ['Corte Clásico', 'Ironman', 'Marvel', 'Negra'],
-    image: './assets/images/products/hellokitty-tennis-classic.jpg',
-    isPlaceholder: false,
-  },
-  {
     id: 'spiderman-hooded-comic-back',
     name: 'Camiseta Spider-Man "Red Hooded Comic"',
     category: 'marvel',
@@ -198,12 +187,12 @@ export const products = [
   // ==========================================
   {
     id: 'hellokitty-tennis-classic',
-    name: 'Camiseta Hello Kitty "Vintage Tennis Club" (Regular)',
+    name: 'Camiseta Retro Hello Kitty Sports (Regular)',
     category: 'hellokitty',
-    description: 'Corte clásico unisex en color marfil/crema vintage. Gráfica nostálgica de Hello Kitty con raqueta de tenis y tipografía bold roja retro.',
+    description: 'Corte clásico unisex en color blanco con gráfica retro Hello Kitty Sports (raqueta de tenis y tipografía bold roja).',
     price: '$14 USD',
     featured: true,
-    tags: ['Corte Clásico', 'Hello Kitty', 'Tennis Club', 'Crema'],
+    tags: ['Corte Clásico', 'Hello Kitty', 'Retro Sports', 'Blanco'],
     image: './assets/images/products/hellokitty-tennis-classic.jpg',
     isPlaceholder: false,
   },
